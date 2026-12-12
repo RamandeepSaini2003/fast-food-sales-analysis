@@ -95,6 +95,7 @@ The pie chart shows the share of revenue; the bar chart shows order counts.
 ```bash
 git clone https://github.com/RamandeepSaini2003/fast-food-sales-analysis
 cd fast-food-sales-analysis
-pip install -r requirements.txt
-jupyter notebook fast_food_sales_analysis.ipynb
+python -m pip install -r requirements.txt
+python -m pip install notebook
+python -m notebook fast_food_sales_analysis.ipynb
 ```
